@@ -1,5 +1,6 @@
 -- 04: Business analysis (MySQL)
 
+
 USE air_cargo;
 
 -- Which airline brand brings in the most revenue?
