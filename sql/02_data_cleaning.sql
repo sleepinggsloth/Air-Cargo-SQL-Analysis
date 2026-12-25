@@ -1,3 +1,4 @@
+-- Air Cargo Analysis
 -- 02: Data cleaning
 -- Run once, after all four tables are loaded.
 USE air_cargo;
