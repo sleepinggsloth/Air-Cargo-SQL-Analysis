@@ -1,5 +1,6 @@
 -- 03: Tasks (MySQL)
 
+
 USE air_cargo;
 
 -- Task: Passengers who travelled on routes 1 to 25
